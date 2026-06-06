@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=KonqPopupMenu/Plugin
+MimeType=all/all;
+Actions=renameToolbox;
+X-KDE-Priority=TopLevel
+X-KDE-StartupNotify=true
+Icon=edit-rename
+
+[Desktop Action renameToolbox]
+Name=Rename with Rename Toolbox
+Name[it]=Rinomina con Rename Toolbox
+Icon=edit-rename
+Exec=rename-toolbox %F

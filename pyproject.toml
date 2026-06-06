@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rename-toolbox"
+version = "0.1.0"
+description = "Lightweight bulk rename utility for Linux/KDE"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Enrico Ghignatti" }
+]
+dependencies = [
+  "PySide6>=6.6"
+]
+
+[project.scripts]
+rename-toolbox = "rename_toolbox.app:main"
+
+[tool.setuptools.packages.find]
+include = ["rename_toolbox*"]
